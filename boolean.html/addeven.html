@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <button onclick="show()">Show sum</button>
+        <p id="get"></p>
+
+        <script>
+            function show(){
+                let sum=0;
+            
+                for(let i=2;i<=100;i+=2){
+                    sum +=i;
+                    
+                }
+                document.getElementById("get").innerHTML="sum is :"+sum;
+            }
+
+            
+        </script>
+    </body>
+</html>

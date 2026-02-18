@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Pyramid of numbers</h1>
+      
+<pre>
+        <script>
+                let rows=4;
+                for(let i=1;i<=rows;i++){
+                    let line= "";
+                for(let spaces=1;spaces<=rows-i;spaces++){
+                    line+=" ";
+                }
+                for(let num=1;num<=(2*i-1);num++){
+                    line+=i;
+                }
+                document.write(line +"\n");
+            }
+        </script>
+</pre>
+    </body>
+</html>

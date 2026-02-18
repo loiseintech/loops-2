@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <button onclick="see()">Show</button>
+        <p id="values"></p>
+
+        <script>
+            function see(){
+                let text="";
+                for( let i=10;i>=1;i--){
+                    text+=i+ "<br>";
+                }
+                document.getElementById("values").innerHTML=text;
+            }
+        </script>
+    </body>
+</html>

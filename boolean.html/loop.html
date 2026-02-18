@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>For loop example</h2>
+        <p id="demo"></p>
+        <button onclick="See()">See numbers</button>
+
+        <script>
+            function See(){
+            let text="";
+            for (let i=1;i<=10;i++){
+                text +=i+"<br>";
+            }
+            document.getElementById("demo").innerHTML=text;
+        }
+        </script>
+    </body>
+</html>

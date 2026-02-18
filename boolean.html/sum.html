@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Sum</h1>
+        <button onclick="get()">Add</button>
+        <P id="sum"></P>
+
+        <script>
+            function get(){
+                let text="";
+                for (i=1;i<=100;i++){
+                     text+="i+"+i+"="+(i+i)+"<br>";
+                }
+               document.getElementById("sum").innerHTML=text;
+            }
+        </script>
+    </body>
+</html>

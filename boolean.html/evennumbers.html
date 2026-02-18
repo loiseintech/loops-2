@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Even numbers</h1>
+        <button onclick="show()">Show numbers</button>
+        <p id="numbers"></p>
+
+        <script> 
+         function show(){
+            let text="";
+            for(let i=2;i<=20;i+=2){
+                text +=i+"<br>";
+            }
+            document.getElementById("numbers").innerHTML=text;
+         }
+
+        </script>
+    </body>
+</html>
